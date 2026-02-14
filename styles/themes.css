@@ -1,0 +1,153 @@
+/* Thème Sombre (par défaut) */
+.dark {
+  --bg-primary: 0 0% 0%;
+  --bg-secondary: 0 0% 10%;
+  --bg-tertiary: 0 0% 20%;
+  --text-primary: 0 0% 100%;
+  --text-secondary: 0 0% 80%;
+  --text-tertiary: 0 0% 60%;
+  --border-primary: 0 0% 20%;
+  --border-secondary: 0 0% 10%;
+  --accent: 217 91% 60%;
+  --surface: 0 0% 10%;
+  --surface-elevated: 0 0% 15%;
+}
+
+/* Thème Clair */
+.light {
+  --bg-primary: 0 0% 100%;
+  --bg-secondary: 0 0% 98%;
+  --bg-tertiary: 0 0% 95%;
+  --text-primary: 0 0% 0%;
+  --text-secondary: 0 0% 20%;
+  --text-tertiary: 0 0% 40%;
+  --border-primary: 0 0% 90%;
+  --border-secondary: 0 0% 95%;
+  --accent: 217 91% 60%;
+  --surface: 0 0% 100%;
+  --surface-elevated: 0 0% 98%;
+}
+
+/* Classes utilitaires basées sur les thèmes */
+.dark .bg-primary {
+  background-color: hsl(var(--bg-primary));
+}
+
+.dark .bg-secondary {
+  background-color: hsl(var(--bg-secondary));
+}
+
+.dark .bg-tertiary {
+  background-color: hsl(var(--bg-tertiary));
+}
+
+.dark .text-primary {
+  color: hsl(var(--text-primary));
+}
+
+.dark .text-secondary {
+  color: hsl(var(--text-secondary));
+}
+
+.dark .text-tertiary {
+  color: hsl(var(--text-tertiary));
+}
+
+.dark .border-primary {
+  border-color: hsl(var(--border-primary));
+}
+
+.dark .border-secondary {
+  border-color: hsl(var(--border-secondary));
+}
+
+.light .bg-primary {
+  background-color: hsl(var(--bg-primary));
+}
+
+.light .bg-secondary {
+  background-color: hsl(var(--bg-secondary));
+}
+
+.light .bg-tertiary {
+  background-color: hsl(var(--bg-tertiary));
+}
+
+.light .text-primary {
+  color: hsl(var(--text-primary));
+}
+
+.light .text-secondary {
+  color: hsl(var(--text-secondary));
+}
+
+.light .text-tertiary {
+  color: hsl(var(--text-tertiary));
+}
+
+.light .border-primary {
+  border-color: hsl(var(--border-primary));
+}
+
+.light .border-secondary {
+  border-color: hsl(var(--border-secondary));
+}
+
+/* Transitions fluides entre thèmes */
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+/* Classes spécifiques pour l'interface Kora */
+.dark .kora-bg {
+  background: linear-gradient(135deg, hsl(var(--bg-primary)) 0%, hsl(var(--bg-secondary)) 100%);
+}
+
+.light .kora-bg {
+  background: linear-gradient(135deg, hsl(var(--bg-primary)) 0%, hsl(var(--bg-secondary)) 100%);
+}
+
+.dark .kora-panel {
+  background: hsl(var(--surface-elevated));
+  backdrop-filter: blur(20px);
+  border: 1px solid hsl(var(--border-primary));
+}
+
+.light .kora-panel {
+  background: hsl(var(--surface));
+  backdrop-filter: blur(20px);
+  border: 1px solid hsl(var(--border-primary));
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.dark .kora-input {
+  background: hsl(var(--bg-tertiary));
+  border: 1px solid hsl(var(--border-primary));
+  color: hsl(var(--text-primary));
+}
+
+.light .kora-input {
+  background: hsl(var(--bg-secondary));
+  border: 1px solid hsl(var(--border-primary));
+  color: hsl(var(--text-primary));
+}
+
+.dark .kora-button {
+  background: hsl(var(--bg-tertiary));
+  color: hsl(var(--text-primary));
+  border: 1px solid hsl(var(--border-primary));
+}
+
+.light .kora-button {
+  background: hsl(var(--bg-secondary));
+  color: hsl(var(--text-primary));
+  border: 1px solid hsl(var(--border-primary));
+}
+
+.dark .kora-button:hover {
+  background: hsl(var(--surface-elevated));
+}
+
+.light .kora-button:hover {
+  background: hsl(var(--bg-tertiary));
+}

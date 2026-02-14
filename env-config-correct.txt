@@ -1,0 +1,13 @@
+# Configuration Base de Données PostgreSQL - KoraGo
+DATABASE_URL="postgresql://postgres:kora123@localhost:5432/kora_db"
+ 
+# Clé secrète pour JWT
+JWT_SECRET="votre_cle_secrete_jwt_tres_securise_ici"
+ 
+# Configuration Google Maps
+NEXT_PUBLIC_GOOGLE_MAPS_API_KEY="AIzaSyCrbY593deLu2Oic6xjs2BLN1UHmi2rBnQ"
+ 
+# Configuration de l'application
+NODE_ENV="development"
+PORT=3000
+NEXT_PUBLIC_APP_URL="http://localhost:3000"

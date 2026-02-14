@@ -1,0 +1,11 @@
+# Copiez ce fichier en .env.local et ajoutez votre vraie clé API
+
+# Base de données PostgreSQL
+DATABASE_URL="postgres://user:password@localhost:5432/kora"
+
+# Google Maps API - OBTENEZ UNE CLÉ ICI : https://console.cloud.google.com/
+# Activez ces APIs : Maps JavaScript API, Places API, Geocoding API, Directions API
+NEXT_PUBLIC_GOOGLE_MAPS_API_KEY="VOTRE_CLÉ_API_GOOGLE_MAPS_ICI"
+
+# Configuration (optionnel)
+NEXT_PUBLIC_APP_URL="http://localhost:3000"

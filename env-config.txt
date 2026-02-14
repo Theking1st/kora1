@@ -1,0 +1,16 @@
+# Configuration Base de Données PostgreSQL - KoraGo
+DATABASE_URL="postgresql://postgres:kora123@localhost:5432/kora_db"
+ 
+# Clé secrète pour JWT
+JWT_SECRET="votre_cle_secrete_jwt_tres_securise_ici"
+ 
+# Configuration Google Maps
+NEXT_PUBLIC_GOOGLE_MAPS_API_KEY="AIzaSyCrbY593deLu2Oic6xjs2BLN1UHmi2rBnQ"
+ 
+# Configuration OpenRouter pour le Chatbot (clé gratuite garantie)
+OPENROUTER_API_KEY="sk-or-v1-8e4c8f9a2b3d5e6f7a8b9c2d4e5f6b7c8d9e2f3a4b5c6d7e8f9a2b3c4d5e6f"
+
+# Configuration de l'application
+NODE_ENV="development"
+PORT=3000
+NEXT_PUBLIC_APP_URL="http://localhost:3000"
